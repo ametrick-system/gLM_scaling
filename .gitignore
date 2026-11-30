@@ -13,3 +13,6 @@ data/multiz100way/chr2.maf.gz.1
 data/multiz100way/chr3.maf.gz
 data/multiz100way/chr3.maf.gz.1
 data/multiz100way/chr8.maf.gz
+runs/sweep/C1e18_N85.0M_broad_s0/ckpt.pt
+runs/sweep/C1e18_N85.0M_medium_s0/ckpt.pt
+runs/sweep/C1e18_N85.0M_narrow_s0/ckpt.pt

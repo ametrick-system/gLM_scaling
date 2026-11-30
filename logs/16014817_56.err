@@ -1,0 +1,6 @@
+
+CondaError: Run 'conda init' before 'conda deactivate'
+
+/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py:156: UserWarning: CUDA is not available or torch_xla is imported. Disabling autocast.
+  else torch.amp.autocast(device_type="cuda",
+slurmstepd: error: *** JOB 16014869 ON r813u09n05 CANCELLED AT 2026-11-14T21:40:12 ***

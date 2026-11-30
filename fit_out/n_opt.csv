@@ -1,0 +1,8 @@
+budget_flops,spread,n_opt,used_in_law
+1.000e+16,broad,1.612639e+06,True
+1.000e+17,broad,1.113190e+07,True
+1.000e+18,broad,7.546201e+07,True
+1.000e+17,medium,9.293888e+06,True
+1.000e+18,medium,9.920754e+07,True
+1.000e+17,narrow,1.229137e+07,True
+1.000e+18,narrow,1.299107e+08,True

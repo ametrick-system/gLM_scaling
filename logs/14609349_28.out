@@ -1,0 +1,19 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 445k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[node] r109u32n01.mccleary.ycrc.yale.edu  gpu=NVIDIA GeForce RTX 3090  torch=2.11.0+cu128
+[batch] lines:28
+[run] line=28 spread=medium size_index=4 lr=4.240826e-04
+C1e17_N108.0M_medium_s0 step 0/487 train 3.0192 val 3.7993 bits/nt  16k tok/s
+C1e17_N108.0M_medium_s0 step 100/487 train 1.9299 val 1.9284 bits/nt  68k tok/s
+C1e17_N108.0M_medium_s0 step 200/487 train 1.9054 val 1.9155 bits/nt  68k tok/s
+C1e17_N108.0M_medium_s0 step 300/487 train 1.9038 val 1.9133 bits/nt  69k tok/s
+C1e17_N108.0M_medium_s0 step 400/487 train 1.9018 val 1.9116 bits/nt  70k tok/s
+C1e17_N108.0M_medium_s0 step 486/487 train 1.9047 val 1.9117 bits/nt  70k tok/s
+done C1e17_N108.0M_medium_s0: 1.9069 bits/nt

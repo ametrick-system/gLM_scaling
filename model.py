@@ -35,7 +35,6 @@ class GPTConfig:
     pos_emb: str = "rope" # "rope" | "learned"
     tie_embeddings: bool = True
 
-
 ## RoPE ##################################################################################
 
 def _rope_cache(seq_len: int, head_dim: int, device, dtype, base: float = 10000.0):
@@ -43,7 +42,6 @@ def _rope_cache(seq_len: int, head_dim: int, device, dtype, base: float = 10000.
     t = torch.arange(seq_len, device=device).float()
     freqs = torch.outer(t, inv)
     return torch.cos(freqs).to(dtype), torch.sin(freqs).to(dtype)
-
 
 def _apply_rope(x: torch.Tensor, cos: torch.Tensor, sin: torch.Tensor) -> torch.Tensor:
     # x: (B, nh, T, hd)
@@ -174,7 +172,9 @@ class GPT(nn.Module):
             pos = torch.arange(T, device=idx.device)
             x = x + self.wpe(pos)
         else:
-            if self._rope is None or self._rope[0].shape[0] < T:
+            if (self._rope is None or self._rope[0].shape[0] < T
+                    or self._rope[0].dtype != x.dtype
+                    or self._rope[0].device != x.device):
                 self._rope = _rope_cache(
                     self.cfg.block_size, self.cfg.n_embd // self.cfg.n_head,
                     idx.device, x.dtype,

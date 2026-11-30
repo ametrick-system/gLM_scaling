@@ -1,0 +1,90 @@
+
+CondaError: Run 'conda init' before 'conda deactivate'
+
+Traceback (most recent call last):
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 303, in <module>
+    main()
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 247, in main
+    _, loss = model(x, y)
+              ^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 472, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1038, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1053, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1037, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1798, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1570, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2499, in compile_to_module
+    return self._compile_to_module()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2509, in _compile_to_module
+    mod = self._compile_to_module_lines(wrapper_code)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2584, in _compile_to_module_lines
+    mod = PyCodeCache.load_by_key_path(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/codecache.py", line 3764, in load_by_key_path
+    mod = _reload_python_module(key, path, set_sys_modules=in_toplevel)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/runtime/compile_tasks.py", line 35, in _reload_python_module
+    exec(code, mod.__dict__, mod.__dict__)
+  File "/home/asm242/.cache/glm/inductor/sn/csnm3hfzlq2uqcufzbmovm62g2gsm37gvmarrikgfldsg7knfwb2.py", line 1878, in <module>
+    async_compile.wait(globals())
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/async_compile.py", line 699, in wait
+    self._wait_futures(scope)
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/async_compile.py", line 719, in _wait_futures
+    kernel = result.result()
+             ^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/codecache.py", line 4361, in result
+    return self.result_fn()
+           ^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/async_compile.py", line 444, in get_result
+    raise e.with_name(kernel_name) from e
+torch._inductor.exc.InductorError: SubprocException: An exception occurred in a subprocess:
+
+Name=triton_poi_fused__to_copy_t_3
+Traceback (most recent call last):
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/compile_worker/subproc_pool.py", line 457, in do_job
+    result = job()
+             ^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/runtime/compile_tasks.py", line 68, in _worker_compile_triton
+    kernel.precompile(warm_cache_only=True)
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 491, in precompile
+    self._precompile_worker()
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 522, in _precompile_worker
+    compile_results.append(self._precompile_config(c))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 872, in _precompile_config
+    binary = triton.compile(*compile_args, **compile_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/triton/compiler/compiler.py", line 360, in compile
+    return CompiledKernel(src, metadata_group, hash)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/triton/compiler/compiler.py", line 424, in __init__
+    file.suffix[1:]: file.read_bytes() if file.suffix[1:] == binary_ext else file.read_text()
+                     ^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/pathlib.py", line 1020, in read_bytes
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+FAILED line 51 (continuing batch)

@@ -1,0 +1,82 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 424k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:164
+[run] line=164 spread=broad size_index=0 lr=1.755076e-03
+C1e16_N0.4M_broad_s0 step 0/6875 train 2.8390 val 2.7525 bits/nt  15k tok/s
+C1e16_N0.4M_broad_s0 step 100/6875 train 1.9122 val 1.9171 bits/nt  4736k tok/s
+C1e16_N0.4M_broad_s0 step 200/6875 train 1.9125 val 1.9140 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 300/6875 train 1.9094 val 1.9130 bits/nt  4772k tok/s
+C1e16_N0.4M_broad_s0 step 400/6875 train 1.9086 val 1.9123 bits/nt  4764k tok/s
+C1e16_N0.4M_broad_s0 step 500/6875 train 1.9079 val 1.9127 bits/nt  4756k tok/s
+C1e16_N0.4M_broad_s0 step 600/6875 train 1.9085 val 1.9123 bits/nt  4761k tok/s
+C1e16_N0.4M_broad_s0 step 700/6875 train 1.9084 val 1.9103 bits/nt  4755k tok/s
+C1e16_N0.4M_broad_s0 step 800/6875 train 1.9067 val 1.9108 bits/nt  4751k tok/s
+C1e16_N0.4M_broad_s0 step 900/6875 train 1.9060 val 1.9108 bits/nt  4751k tok/s
+C1e16_N0.4M_broad_s0 step 1000/6875 train 1.9053 val 1.9106 bits/nt  4749k tok/s
+C1e16_N0.4M_broad_s0 step 1100/6875 train 1.9058 val 1.9108 bits/nt  4750k tok/s
+C1e16_N0.4M_broad_s0 step 1200/6875 train 1.9071 val 1.9104 bits/nt  4751k tok/s
+C1e16_N0.4M_broad_s0 step 1300/6875 train 1.9084 val 1.9098 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 1400/6875 train 1.9049 val 1.9097 bits/nt  4729k tok/s
+C1e16_N0.4M_broad_s0 step 1500/6875 train 1.9090 val 1.9099 bits/nt  4728k tok/s
+C1e16_N0.4M_broad_s0 step 1600/6875 train 1.9070 val 1.9095 bits/nt  4732k tok/s
+C1e16_N0.4M_broad_s0 step 1700/6875 train 1.9061 val 1.9095 bits/nt  4735k tok/s
+C1e16_N0.4M_broad_s0 step 1800/6875 train 1.9045 val 1.9094 bits/nt  4733k tok/s
+C1e16_N0.4M_broad_s0 step 1900/6875 train 1.9064 val 1.9098 bits/nt  4735k tok/s
+C1e16_N0.4M_broad_s0 step 2000/6875 train 1.9065 val 1.9094 bits/nt  4733k tok/s
+C1e16_N0.4M_broad_s0 step 2100/6875 train 1.9056 val 1.9093 bits/nt  4729k tok/s
+C1e16_N0.4M_broad_s0 step 2200/6875 train 1.9031 val 1.9092 bits/nt  4723k tok/s
+C1e16_N0.4M_broad_s0 step 2300/6875 train 1.9071 val 1.9092 bits/nt  4705k tok/s
+C1e16_N0.4M_broad_s0 step 2400/6875 train 1.9076 val 1.9086 bits/nt  4720k tok/s
+C1e16_N0.4M_broad_s0 step 2500/6875 train 1.9074 val 1.9094 bits/nt  4718k tok/s
+C1e16_N0.4M_broad_s0 step 2600/6875 train 1.9057 val 1.9089 bits/nt  4739k tok/s
+C1e16_N0.4M_broad_s0 step 2700/6875 train 1.9041 val 1.9088 bits/nt  4753k tok/s
+C1e16_N0.4M_broad_s0 step 2800/6875 train 1.9060 val 1.9090 bits/nt  4753k tok/s
+C1e16_N0.4M_broad_s0 step 2900/6875 train 1.9051 val 1.9087 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 3000/6875 train 1.9026 val 1.9086 bits/nt  4753k tok/s
+C1e16_N0.4M_broad_s0 step 3100/6875 train 1.9062 val 1.9085 bits/nt  4751k tok/s
+C1e16_N0.4M_broad_s0 step 3200/6875 train 1.9052 val 1.9090 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 3300/6875 train 1.9029 val 1.9085 bits/nt  4754k tok/s
+C1e16_N0.4M_broad_s0 step 3400/6875 train 1.9032 val 1.9085 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 3500/6875 train 1.9060 val 1.9086 bits/nt  4754k tok/s
+C1e16_N0.4M_broad_s0 step 3600/6875 train 1.9031 val 1.9085 bits/nt  4754k tok/s
+C1e16_N0.4M_broad_s0 step 3700/6875 train 1.9073 val 1.9083 bits/nt  4724k tok/s
+C1e16_N0.4M_broad_s0 step 3800/6875 train 1.9029 val 1.9084 bits/nt  4721k tok/s
+C1e16_N0.4M_broad_s0 step 3900/6875 train 1.9038 val 1.9084 bits/nt  4719k tok/s
+C1e16_N0.4M_broad_s0 step 4000/6875 train 1.9052 val 1.9087 bits/nt  4720k tok/s
+C1e16_N0.4M_broad_s0 step 4100/6875 train 1.9054 val 1.9081 bits/nt  4719k tok/s
+C1e16_N0.4M_broad_s0 step 4200/6875 train 1.9043 val 1.9082 bits/nt  4720k tok/s
+C1e16_N0.4M_broad_s0 step 4300/6875 train 1.9028 val 1.9083 bits/nt  4722k tok/s
+C1e16_N0.4M_broad_s0 step 4400/6875 train 1.9008 val 1.9081 bits/nt  4706k tok/s
+C1e16_N0.4M_broad_s0 step 4500/6875 train 1.9027 val 1.9080 bits/nt  4718k tok/s
+C1e16_N0.4M_broad_s0 step 4600/6875 train 1.9043 val 1.9081 bits/nt  4720k tok/s
+C1e16_N0.4M_broad_s0 step 4700/6875 train 1.9027 val 1.9082 bits/nt  4725k tok/s
+C1e16_N0.4M_broad_s0 step 4800/6875 train 1.9059 val 1.9082 bits/nt  4753k tok/s
+C1e16_N0.4M_broad_s0 step 4900/6875 train 1.9049 val 1.9084 bits/nt  4752k tok/s
+C1e16_N0.4M_broad_s0 step 5000/6875 train 1.9034 val 1.9079 bits/nt  4753k tok/s
+C1e16_N0.4M_broad_s0 step 5100/6875 train 1.9054 val 1.9079 bits/nt  4730k tok/s
+C1e16_N0.4M_broad_s0 step 5200/6875 train 1.9021 val 1.9080 bits/nt  4706k tok/s
+C1e16_N0.4M_broad_s0 step 5300/6875 train 1.9024 val 1.9078 bits/nt  4708k tok/s
+C1e16_N0.4M_broad_s0 step 5400/6875 train 1.9063 val 1.9079 bits/nt  4737k tok/s
+C1e16_N0.4M_broad_s0 step 5500/6875 train 1.9028 val 1.9077 bits/nt  4749k tok/s
+C1e16_N0.4M_broad_s0 step 5600/6875 train 1.9026 val 1.9077 bits/nt  4750k tok/s
+C1e16_N0.4M_broad_s0 step 5700/6875 train 1.9039 val 1.9079 bits/nt  4747k tok/s
+C1e16_N0.4M_broad_s0 step 5800/6875 train 1.9060 val 1.9079 bits/nt  4744k tok/s
+C1e16_N0.4M_broad_s0 step 5900/6875 train 1.9038 val 1.9079 bits/nt  4749k tok/s
+C1e16_N0.4M_broad_s0 step 6000/6875 train 1.9037 val 1.9080 bits/nt  4748k tok/s
+C1e16_N0.4M_broad_s0 step 6100/6875 train 1.9020 val 1.9078 bits/nt  4750k tok/s
+C1e16_N0.4M_broad_s0 step 6200/6875 train 1.9021 val 1.9079 bits/nt  4748k tok/s
+C1e16_N0.4M_broad_s0 step 6300/6875 train 1.9046 val 1.9079 bits/nt  4734k tok/s
+C1e16_N0.4M_broad_s0 step 6400/6875 train 1.9009 val 1.9078 bits/nt  4719k tok/s
+C1e16_N0.4M_broad_s0 step 6500/6875 train 1.9025 val 1.9080 bits/nt  4721k tok/s
+C1e16_N0.4M_broad_s0 step 6600/6875 train 1.9022 val 1.9077 bits/nt  4698k tok/s
+C1e16_N0.4M_broad_s0 step 6700/6875 train 1.9052 val 1.9077 bits/nt  4721k tok/s
+C1e16_N0.4M_broad_s0 step 6800/6875 train 1.9025 val 1.9077 bits/nt  4717k tok/s
+C1e16_N0.4M_broad_s0 step 6874/6875 train 1.9031 val 1.9079 bits/nt  4741k tok/s
+done C1e16_N0.4M_broad_s0: 1.9032 bits/nt

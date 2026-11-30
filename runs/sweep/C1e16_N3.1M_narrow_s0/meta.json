@@ -51,13 +51,13 @@
   },
   "batching": {
     "micro_batch": 16,
-    "grad_accum": 32,
-    "tokens_per_step": 524288,
-    "total_steps": 603
+    "grad_accum": 16,
+    "tokens_per_step": 262144,
+    "total_steps": 1206
   },
   "data": {
-    "train_bin": "data/corpora/narrow.bin",
-    "val_bin": "data/corpora/val.bin",
+    "train_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/narrow.bin",
+    "val_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/val.bin",
     "unique_tokens_U_D": 773677762,
     "repetitions_R_D": -0.5911924608219514,
     "epochs_equivalent": 0.40880753917804863
@@ -68,13 +68,11 @@
   "dtype": "bfloat16",
   "torch": "2.11.0+cu128",
   "hardware": {
-    "node": "a1127u44n01.mghpcc.ycrc.yale.edu",
-    "gpu": "NVIDIA H100 80GB HBM3",
-    "slurm_job": "31410047_0",
+    "node": "r109u24n01.mccleary.ycrc.yale.edu",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "slurm_job": "16015090_0",
     "torch_cuda_build": "12.8",
-    "mfu_peak_flops": 989000000000000.0,
-    "mfu_peak_source": "detected:h100-sxm",
-    "device_name": "NVIDIA H100 80GB HBM3",
-    "capability": "sm_90"
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "capability": "sm_86"
   }
 }

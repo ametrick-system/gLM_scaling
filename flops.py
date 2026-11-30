@@ -64,18 +64,19 @@ def flops_per_token(
     """Follows Chinchilla paper Appendix F calculations"""
     d, L, T, V = n_embd, n_layer, block_size, vocab_size
 
-    qkv = 3 * 2 * d * d
+    qkv = 6 * d * d
     attn_logits = 2 * T * d
     attn_softmax = 3 * T * n_head
     attn_values = 2 * T * d
     out_proj = 2 * d * d
-    mlp = 2 * 2 * ffn_mult * d * d
+    mlp = 4 * ffn_mult * d * d
 
+    # (with ffn_mult = 4) C_layer = 24d^2 + 4Td + 3TH
     per_layer = qkv + attn_logits + attn_softmax + attn_values + out_proj + mlp
-    logits = 2 * d * V
+    logits = 2 * d * V # final projection
 
-    fwd = L * per_layer + logits
-    total = 3.0 * fwd if include_backward else float(fwd)
+    fwd = L * per_layer + logits # one forward pass
+    total = 3.0 * fwd if include_backward else float(fwd) # forward + backward pass = 3 * forward pass
 
     dense_only = L * (qkv + out_proj + mlp) + logits
     attn_only = L * (attn_logits + attn_softmax + attn_values)
@@ -111,7 +112,8 @@ def shape_for_target_params(
     d_multiple: int = 64,
     min_layers: int = 2,
 ) -> Shape:
-    """Pick (n_layer, n_head, n_embd) hitting ~n_target non-embedding params
+    """
+    Pick (n_layer, n_head, n_embd) hitting ~n_target non-embedding params
 
     Holds width/depth ratio fixed at aspect_ratio (d_model / n_layer),
     so model shape is not a free variable confounded with size

@@ -1,0 +1,53 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:136
+[run] line=136 spread=medium size_index=33 lr=4.008888e-04
+C1e18_N134.9M_medium_s0 step 0/3952 train 3.3120 val 2.5459 bits/nt  4k tok/s
+C1e18_N134.9M_medium_s0 step 100/3952 train 1.9440 val 1.9345 bits/nt  62k tok/s
+C1e18_N134.9M_medium_s0 step 200/3952 train 1.9046 val 1.9148 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 300/3952 train 1.9020 val 1.9104 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 400/3952 train 1.9015 val 1.9096 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 500/3952 train 1.9011 val 1.9097 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 600/3952 train 1.9005 val 1.9097 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 700/3952 train 1.8979 val 1.9086 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 800/3952 train 1.8994 val 1.9088 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 900/3952 train 1.9011 val 1.9078 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1000/3952 train 1.8959 val 1.9082 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1100/3952 train 1.8957 val 1.9077 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1200/3952 train 1.8963 val 1.9079 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1300/3952 train 1.8990 val 1.9077 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1400/3952 train 1.8974 val 1.9080 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1500/3952 train 1.8958 val 1.9075 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1600/3952 train 1.8955 val 1.9073 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1700/3952 train 1.8980 val 1.9074 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1800/3952 train 1.8947 val 1.9068 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 1900/3952 train 1.8974 val 1.9067 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2000/3952 train 1.8935 val 1.9069 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2100/3952 train 1.8948 val 1.9075 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2200/3952 train 1.8919 val 1.9064 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2300/3952 train 1.8951 val 1.9068 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2400/3952 train 1.8944 val 1.9066 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2500/3952 train 1.8915 val 1.9063 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2600/3952 train 1.8936 val 1.9063 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2700/3952 train 1.8962 val 1.9060 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2800/3952 train 1.8916 val 1.9058 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 2900/3952 train 1.8929 val 1.9060 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3000/3952 train 1.8921 val 1.9062 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3100/3952 train 1.8904 val 1.9057 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3200/3952 train 1.8918 val 1.9058 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3300/3952 train 1.8908 val 1.9060 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3400/3952 train 1.8934 val 1.9056 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3500/3952 train 1.8909 val 1.9057 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3600/3952 train 1.8930 val 1.9057 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3700/3952 train 1.8903 val 1.9054 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3800/3952 train 1.8903 val 1.9055 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3900/3952 train 1.8906 val 1.9056 bits/nt  61k tok/s
+C1e18_N134.9M_medium_s0 step 3951/3952 train 1.8915 val 1.9053 bits/nt  61k tok/s
+done C1e18_N134.9M_medium_s0: 1.8981 bits/nt

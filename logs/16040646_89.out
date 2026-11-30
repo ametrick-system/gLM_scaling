@@ -1,0 +1,32 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:89
+[run] line=89 spread=broad size_index=26 lr=6.130177e-04
+C1e17_N25.2M_broad_s2 step 0/1889 train 3.0416 val 2.2735 bits/nt  7k tok/s
+C1e17_N25.2M_broad_s2 step 100/1889 train 1.9109 val 1.9161 bits/nt  250k tok/s
+C1e17_N25.2M_broad_s2 step 200/1889 train 1.9100 val 1.9148 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 300/1889 train 1.9086 val 1.9119 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 400/1889 train 1.9065 val 1.9112 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 500/1889 train 1.9046 val 1.9100 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 600/1889 train 1.9050 val 1.9098 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 700/1889 train 1.9055 val 1.9091 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 800/1889 train 1.9046 val 1.9089 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 900/1889 train 1.9036 val 1.9083 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1000/1889 train 1.9055 val 1.9078 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1100/1889 train 1.9027 val 1.9083 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1200/1889 train 1.9029 val 1.9080 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1300/1889 train 1.9031 val 1.9077 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1400/1889 train 1.9041 val 1.9075 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1500/1889 train 1.9024 val 1.9073 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1600/1889 train 1.8984 val 1.9073 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1700/1889 train 1.9027 val 1.9071 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1800/1889 train 1.9041 val 1.9072 bits/nt  248k tok/s
+C1e17_N25.2M_broad_s2 step 1888/1889 train 1.9038 val 1.9070 bits/nt  248k tok/s
+done C1e17_N25.2M_broad_s2: 1.9025 bits/nt

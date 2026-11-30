@@ -9,7 +9,7 @@
   "seed": 0,
   "unique_tokens_U_D": 773677762,
   "repetitions_R_D": -0.5911924608219514,
-  "val_loss_nats": 1.3207524721622468,
-  "val_bits_per_nt": 1.905443041830312,
+  "val_loss_nats": 1.319854532957077,
+  "val_bits_per_nt": 1.904147589391994,
   "val_tokens_scored": 8192000
 }

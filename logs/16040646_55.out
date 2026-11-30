@@ -1,0 +1,81 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:55
+[run] line=55 spread=narrow size_index=10 lr=8.757399e-04
+C1e17_N6.1M_narrow_s1 step 0/6719 train 3.1126 val 2.5882 bits/nt  10k tok/s
+C1e17_N6.1M_narrow_s1 step 100/6719 train 1.9038 val 1.9192 bits/nt  727k tok/s
+C1e17_N6.1M_narrow_s1 step 200/6719 train 1.9026 val 1.9145 bits/nt  721k tok/s
+C1e17_N6.1M_narrow_s1 step 300/6719 train 1.9024 val 1.9128 bits/nt  719k tok/s
+C1e17_N6.1M_narrow_s1 step 400/6719 train 1.9001 val 1.9114 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 500/6719 train 1.8973 val 1.9106 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 600/6719 train 1.9008 val 1.9101 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 700/6719 train 1.9012 val 1.9095 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 800/6719 train 1.8977 val 1.9095 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 900/6719 train 1.8998 val 1.9090 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1000/6719 train 1.8971 val 1.9093 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1100/6719 train 1.8967 val 1.9088 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 1200/6719 train 1.8972 val 1.9087 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1300/6719 train 1.8977 val 1.9085 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1400/6719 train 1.8991 val 1.9083 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1500/6719 train 1.8909 val 1.9080 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 1600/6719 train 1.8979 val 1.9080 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 1700/6719 train 1.8961 val 1.9086 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1800/6719 train 1.8990 val 1.9078 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 1900/6719 train 1.8960 val 1.9080 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2000/6719 train 1.8991 val 1.9082 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2100/6719 train 1.8959 val 1.9073 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2200/6719 train 1.8969 val 1.9077 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2300/6719 train 1.8944 val 1.9076 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2400/6719 train 1.8982 val 1.9071 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2500/6719 train 1.8935 val 1.9082 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2600/6719 train 1.8946 val 1.9071 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2700/6719 train 1.8969 val 1.9073 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2800/6719 train 1.8967 val 1.9074 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 2900/6719 train 1.8935 val 1.9073 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3000/6719 train 1.8964 val 1.9072 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3100/6719 train 1.8951 val 1.9075 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3200/6719 train 1.8954 val 1.9068 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3300/6719 train 1.8964 val 1.9074 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3400/6719 train 1.8964 val 1.9072 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3500/6719 train 1.8915 val 1.9077 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3600/6719 train 1.8933 val 1.9070 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3700/6719 train 1.8955 val 1.9070 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3800/6719 train 1.8909 val 1.9071 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 3900/6719 train 1.8947 val 1.9067 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4000/6719 train 1.8941 val 1.9069 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4100/6719 train 1.8907 val 1.9069 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4200/6719 train 1.8925 val 1.9065 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4300/6719 train 1.8909 val 1.9067 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4400/6719 train 1.8934 val 1.9063 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4500/6719 train 1.8939 val 1.9065 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4600/6719 train 1.8919 val 1.9065 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4700/6719 train 1.8953 val 1.9068 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 4800/6719 train 1.8901 val 1.9064 bits/nt  716k tok/s
+C1e17_N6.1M_narrow_s1 step 4900/6719 train 1.8941 val 1.9061 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 5000/6719 train 1.8927 val 1.9065 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 5100/6719 train 1.8920 val 1.9065 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 5200/6719 train 1.8901 val 1.9066 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 5300/6719 train 1.8924 val 1.9064 bits/nt  717k tok/s
+C1e17_N6.1M_narrow_s1 step 5400/6719 train 1.8924 val 1.9063 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 5500/6719 train 1.8916 val 1.9062 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 5600/6719 train 1.8925 val 1.9061 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 5700/6719 train 1.8914 val 1.9059 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 5800/6719 train 1.8890 val 1.9065 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 5900/6719 train 1.8899 val 1.9061 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6000/6719 train 1.8873 val 1.9063 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6100/6719 train 1.8933 val 1.9060 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6200/6719 train 1.8897 val 1.9059 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6300/6719 train 1.8907 val 1.9061 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6400/6719 train 1.8935 val 1.9060 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6500/6719 train 1.8900 val 1.9060 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6600/6719 train 1.8888 val 1.9060 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6700/6719 train 1.8916 val 1.9060 bits/nt  718k tok/s
+C1e17_N6.1M_narrow_s1 step 6718/6719 train 1.8909 val 1.9060 bits/nt  718k tok/s
+done C1e17_N6.1M_narrow_s1: 1.8992 bits/nt

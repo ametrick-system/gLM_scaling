@@ -1,0 +1,22 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 443k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[node] r109u32n01.mccleary.ycrc.yale.edu  gpu=NVIDIA GeForce RTX 3090  torch=2.11.0+cu128
+[batch] lines:24
+[run] line=24 spread=narrow size_index=3 lr=4.814066e-04
+C1e17_N65.4M_narrow_s0 step 0/780 train 3.3134 val 2.5610 bits/nt  5k tok/s
+C1e17_N65.4M_narrow_s0 step 100/780 train 1.9204 val 1.9317 bits/nt  107k tok/s
+C1e17_N65.4M_narrow_s0 step 200/780 train 1.9050 val 1.9162 bits/nt  106k tok/s
+C1e17_N65.4M_narrow_s0 step 300/780 train 1.9024 val 1.9132 bits/nt  104k tok/s
+C1e17_N65.4M_narrow_s0 step 400/780 train 1.9007 val 1.9118 bits/nt  103k tok/s
+C1e17_N65.4M_narrow_s0 step 500/780 train 1.8989 val 1.9104 bits/nt  103k tok/s
+C1e17_N65.4M_narrow_s0 step 600/780 train 1.8993 val 1.9097 bits/nt  103k tok/s
+C1e17_N65.4M_narrow_s0 step 700/780 train 1.8995 val 1.9091 bits/nt  103k tok/s
+C1e17_N65.4M_narrow_s0 step 779/780 train 1.8992 val 1.9092 bits/nt  103k tok/s
+done C1e17_N65.4M_narrow_s0: 1.9044 bits/nt

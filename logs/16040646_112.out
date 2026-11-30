@@ -1,0 +1,21 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:112
+[run] line=112 spread=medium size_index=37 lr=4.814066e-04
+C1e17_N65.4M_medium_s1 step 0/780 train 3.4279 val 2.1103 bits/nt  5k tok/s
+C1e17_N65.4M_medium_s1 step 100/780 train 1.9190 val 1.9310 bits/nt  108k tok/s
+C1e17_N65.4M_medium_s1 step 200/780 train 1.9040 val 1.9148 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 300/780 train 1.9005 val 1.9118 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 400/780 train 1.9010 val 1.9108 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 500/780 train 1.9031 val 1.9100 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 600/780 train 1.8968 val 1.9093 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 700/780 train 1.9004 val 1.9091 bits/nt  107k tok/s
+C1e17_N65.4M_medium_s1 step 779/780 train 1.8961 val 1.9087 bits/nt  107k tok/s
+done C1e17_N65.4M_medium_s1: 1.9042 bits/nt

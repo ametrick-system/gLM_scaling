@@ -32,7 +32,6 @@ import torch
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
-from design import peak_flops_for_device
 from model import GPT, GPTConfig
 
 LN2 = math.log(2.0) # bits/nt = loss / ln(2)
@@ -121,6 +120,10 @@ def main():
     p.add_argument("--val-bin", required=True)
     p.add_argument("--out-dir", type=Path, default=Path("runs"))
     p.add_argument("--micro-batch", type=int, default=16)
+    p.add_argument("--eval-batch", type=int, default=None,
+                   help="val batch size (default: --micro-batch). Validation "
+                        "scores a prefix of val.bin of max_batches*eval_batch*"
+                        "block_size tokens")
     p.add_argument("--tokens-per-step", type=int, default=524_288,
                    help="global batch in tokens; held fixed across the sweep")
     p.add_argument("--lr", type=float, default=6e-4)
@@ -136,8 +139,6 @@ def main():
     p.add_argument("--compile", action="store_true")
     p.add_argument("--save-ckpt", action="store_true",
                    help="write ckpt.pt (default: only final.json and log.jsonl)")
-    p.add_argument("--gpu-peak-flops", type=float, default=None,
-                   help="dense bf16 peak FLOP/s; enables measured-MFU logging")
     p.add_argument("--max-steps", type=int, default=None,
                    help="stop early (timing/debug); result is NOT a valid "
                         "isoFLOP point and is written to final_TRUNCATED.json")
@@ -182,34 +183,13 @@ def main():
     tokens_per_micro = a.micro_batch * cfg.block_size
     accum = max(1, a.tokens_per_step // tokens_per_micro)
     tokens_per_step = accum * tokens_per_micro
+    eval_bs = a.eval_batch or a.micro_batch
     total_steps = max(1, spec["tokens"] // tokens_per_step)
     min_lr = a.lr * a.min_lr_frac
 
     # repetition bookkeeping for the D' fit
     u_d = train.n_unique_tokens
     r_d = spec["tokens"] / u_d - 1.0
-
-    # peak FLOP/s for the MFU denominator
-    dev_name = torch.cuda.get_device_name(0) if torch.cuda.is_available() else None
-    peak_src, peak = "none", None
-    resolved = peak_flops_for_device(dev_name) if dev_name else None
-    if resolved is not None:
-        peak_key, peak = resolved
-        peak_src = f"detected:{peak_key}"
-        if a.gpu_peak_flops and abs(a.gpu_peak_flops - peak) / peak > 0.05:
-            print(
-                f"!! --gpu-peak-flops {a.gpu_peak_flops:.3g} disagrees with "
-                f"{dev_name} ({peak:.3g} for {peak_key}); IGNORING the flag "
-                f"and using the detected value. MFU would have been off by "
-                f"{peak / a.gpu_peak_flops:.2f}x.",
-                flush=True,
-            )
-            peak_src = f"detected:{peak_key}(flag_{a.gpu_peak_flops:.3g}_ignored)"
-    elif a.gpu_peak_flops:
-        peak, peak_src = a.gpu_peak_flops, "flag:unrecognised_device"
-        print(f"   device {dev_name!r} not in the GPUS table; "
-              f"using --gpu-peak-flops {peak:.3g} for MFU", flush=True)
-    a.gpu_peak_flops = peak
 
     meta = {
         "run_id": run_id,
@@ -223,6 +203,9 @@ def main():
         },
         "batching": {
             "micro_batch": a.micro_batch, "grad_accum": accum,
+            "eval_batch": eval_bs,
+            "val_prefix_tokens_periodic": 50 * eval_bs * cfg.block_size,
+            "val_prefix_tokens_final": 500 * eval_bs * cfg.block_size,
             "tokens_per_step": tokens_per_step, "total_steps": total_steps,
         },
         "data": {
@@ -239,8 +222,6 @@ def main():
             "gpu": os.environ.get("GLM_GPU"),
             "slurm_job": os.environ.get("GLM_SLURM_JOB"),
             "torch_cuda_build": torch.version.cuda,
-            "mfu_peak_flops": peak,
-            "mfu_peak_source": peak_src,
             "device_name": (
                 torch.cuda.get_device_name(0)
                 if torch.cuda.is_available() else None
@@ -253,11 +234,11 @@ def main():
     }
     (out / "meta.json").write_text(json.dumps(meta, indent=2))
 
-    log = open(out / "log.jsonl", "a")
+    log = open(out / "log.jsonl", "w")
     t0 = time.time()
     seen = 0
 
-    # measure MFU over a window
+    # measure throughput over a window
     win_t, win_tok = t0, 0
 
     stop_at = total_steps if a.max_steps is None else min(a.max_steps, total_steps)
@@ -285,11 +266,7 @@ def main():
             win_dt = now - win_t
             win_tokens = seen - win_tok
             tps = win_tokens / win_dt if win_dt > 0 else float("nan")
-            mfu = (
-                tps * spec["flops_per_token"] / a.gpu_peak_flops
-                if a.gpu_peak_flops else None
-            )
-            ev = evaluate(model, val, a.micro_batch, a.device, ctx)
+            ev = evaluate(model, val, eval_bs, a.device, ctx)
             rec = {
                 "step": step, "tokens_seen": seen, "lr": lr,
                 "train_loss_nats": acc_loss,
@@ -298,20 +275,18 @@ def main():
                 "flops_so_far": seen * spec["flops_per_token"],
                 "wall_s": now - t0,
                 "tokens_per_s": tps,
-                "mfu": mfu,
             }
             log.write(json.dumps(rec) + "\n")
             log.flush()
             print(
                 f"{run_id} step {step}/{total_steps} "
                 f"train {acc_loss/LN2:.4f} val {ev['val_bits_per_nt']:.4f} bits/nt"
-                + (f"  {tps/1e3:.0f}k tok/s" if win_dt > 0 else "")
-                + (f"  mfu {mfu:.1%}" if mfu else ""),
+                + (f"  {tps/1e3:.0f}k tok/s" if win_dt > 0 else ""),
                 flush=True,
             )
             win_t, win_tok = time.time(), seen
 
-    final = evaluate(model, val, a.micro_batch, a.device, ctx, max_batches=500)
+    final = evaluate(model, val, eval_bs, a.device, ctx, max_batches=500)
     final_name = "final.json" if a.max_steps is None else "final_TRUNCATED.json" # indicate if run was truncated
     (out / final_name).write_text(json.dumps({
         "truncated": a.max_steps is not None,

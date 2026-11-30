@@ -1,0 +1,80 @@
+{
+  "run_id": "C1e18_N85.0M_narrow_s0",
+  "spec": {
+    "run_id": "C1e18_N85.0M_narrow_s0",
+    "budget_flops": 1e+18,
+    "size_index": 2,
+    "n_layer": 12,
+    "n_head": 12,
+    "n_embd": 768,
+    "n_non_embedding": 84953856,
+    "n_total": 84960000,
+    "block_size": 1024,
+    "tokens": 1602004140,
+    "flops_per_token": 624218112.0,
+    "tokens_per_param": 18.85734462718208,
+    "frac_attention_flops": 0.18354692021496485,
+    "spread": "narrow",
+    "seed": 0
+  },
+  "model_config": {
+    "block_size": 1024,
+    "vocab_size": 8,
+    "n_layer": 12,
+    "n_head": 12,
+    "n_embd": 768,
+    "ffn_mult": 4,
+    "dropout": 0.0,
+    "bias": false,
+    "pos_emb": "rope",
+    "tie_embeddings": true
+  },
+  "param_report": {
+    "n_non_embedding": 84953856,
+    "n_embedding": 6144,
+    "n_total": 84960000,
+    "n_per_layer": 7079424,
+    "actual_total": 84960000,
+    "actual_non_embedding": 84953856
+  },
+  "optim": {
+    "lr": 0.0004506433,
+    "min_lr": 4.5064330000000004e-05,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "warmup_frac": 0.01,
+    "schedule": "cosine_to_token_budget"
+  },
+  "batching": {
+    "micro_batch": 16,
+    "grad_accum": 16,
+    "tokens_per_step": 262144,
+    "total_steps": 6111
+  },
+  "data": {
+    "train_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/narrow.bin",
+    "val_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/val.bin",
+    "unique_tokens_U_D": 773677762,
+    "repetitions_R_D": 1.070634854307729,
+    "epochs_equivalent": 2.070634854307729
+  },
+  "truncated": false,
+  "max_steps": null,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "hardware": {
+    "node": "r109u24n01.mccleary.ycrc.yale.edu",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "slurm_job": "14544562_36",
+    "torch_cuda_build": "12.8",
+    "mfu_peak_flops": null,
+    "mfu_peak_source": "none",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "capability": "sm_86"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "run_id": "C1e19_N598.1M_medium_s0",
+  "spec": {
+    "run_id": "C1e19_N598.1M_medium_s0",
+    "budget_flops": 1e+19,
+    "size_index": 3,
+    "n_layer": 23,
+    "n_head": 23,
+    "n_embd": 1472,
+    "n_non_embedding": 598101568,
+    "n_total": 598113344,
+    "block_size": 1024,
+    "tokens": 2494286368,
+    "flops_per_token": 4009162752.0,
+    "tokens_per_param": 4.170339122066973,
+    "frac_attention_flops": 0.10498396249691587,
+    "spread": "medium",
+    "seed": 0
+  },
+  "model_config": {
+    "block_size": 1024,
+    "vocab_size": 8,
+    "n_layer": 23,
+    "n_head": 23,
+    "n_embd": 1472,
+    "ffn_mult": 4,
+    "dropout": 0.0,
+    "bias": false,
+    "pos_emb": "rope",
+    "tie_embeddings": true
+  },
+  "param_report": {
+    "n_non_embedding": 598101568,
+    "n_embedding": 11776,
+    "n_total": 598113344,
+    "n_per_layer": 26004352,
+    "actual_total": 598113344,
+    "actual_non_embedding": 598101568
+  },
+  "optim": {
+    "lr": 0.0002750376,
+    "min_lr": 2.750376e-05,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "warmup_frac": 0.01,
+    "schedule": "cosine_to_token_budget"
+  },
+  "batching": {
+    "micro_batch": 16,
+    "grad_accum": 16,
+    "tokens_per_step": 262144,
+    "total_steps": 9514
+  },
+  "data": {
+    "train_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/medium.bin",
+    "val_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/val.bin",
+    "unique_tokens_U_D": 775243459,
+    "repetitions_R_D": 2.217423299794652,
+    "epochs_equivalent": 3.217423299794652
+  },
+  "truncated": false,
+  "max_steps": null,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "hardware": {
+    "node": "r109u32n01.mccleary.ycrc.yale.edu",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "slurm_job": "16015091_55",
+    "torch_cuda_build": "12.8",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "capability": "sm_86"
+  }
+}

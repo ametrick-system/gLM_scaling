@@ -1,0 +1,17 @@
+
+CondaError: Run 'conda init' before 'conda deactivate'
+
+Traceback (most recent call last):
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 303, in <module>
+    main()
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 176, in main
+    train = MemmapTokens(a.train_bin, cfg.block_size, seed=spec["seed"] + 1000)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 46, in __init__
+    self.data = np.memmap(path, dtype=np.uint8, mode="r")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/numpy/_core/memmap.py", line 235, in __new__
+    f_ctx = open(
+            ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/asm242/palmer_scratch/corpora/medium.bin'
+FAILED line 19 (continuing batch)

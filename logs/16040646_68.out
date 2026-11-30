@@ -1,0 +1,55 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:68
+[run] line=68 spread=medium size_index=17 lr=7.625842e-04
+C1e17_N10.6M_medium_s2 step 0/4130 train 2.8490 val 2.2074 bits/nt  8k tok/s
+C1e17_N10.6M_medium_s2 step 100/4130 train 1.9144 val 1.9190 bits/nt  502k tok/s
+C1e17_N10.6M_medium_s2 step 200/4130 train 1.9091 val 1.9130 bits/nt  498k tok/s
+C1e17_N10.6M_medium_s2 step 300/4130 train 1.9037 val 1.9126 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 400/4130 train 1.9026 val 1.9114 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 500/4130 train 1.9031 val 1.9105 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 600/4130 train 1.9000 val 1.9103 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 700/4130 train 1.9014 val 1.9093 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 800/4130 train 1.9000 val 1.9086 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 900/4130 train 1.8987 val 1.9085 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1000/4130 train 1.8963 val 1.9091 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1100/4130 train 1.8984 val 1.9088 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1200/4130 train 1.8964 val 1.9081 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1300/4130 train 1.8981 val 1.9084 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1400/4130 train 1.8968 val 1.9076 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 1500/4130 train 1.8985 val 1.9076 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 1600/4130 train 1.8956 val 1.9077 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 1700/4130 train 1.8948 val 1.9079 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 1800/4130 train 1.8996 val 1.9079 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 1900/4130 train 1.8971 val 1.9072 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2000/4130 train 1.8975 val 1.9073 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2100/4130 train 1.8963 val 1.9071 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 2200/4130 train 1.8977 val 1.9073 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2300/4130 train 1.8984 val 1.9072 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2400/4130 train 1.8970 val 1.9069 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2500/4130 train 1.8972 val 1.9065 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2600/4130 train 1.8970 val 1.9069 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2700/4130 train 1.8965 val 1.9068 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2800/4130 train 1.8961 val 1.9069 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 2900/4130 train 1.8956 val 1.9063 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3000/4130 train 1.8950 val 1.9067 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3100/4130 train 1.8932 val 1.9070 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3200/4130 train 1.8970 val 1.9066 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3300/4130 train 1.8948 val 1.9064 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3400/4130 train 1.8977 val 1.9062 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3500/4130 train 1.8948 val 1.9068 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3600/4130 train 1.8918 val 1.9065 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3700/4130 train 1.8963 val 1.9064 bits/nt  496k tok/s
+C1e17_N10.6M_medium_s2 step 3800/4130 train 1.8947 val 1.9062 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 3900/4130 train 1.8935 val 1.9062 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 4000/4130 train 1.8911 val 1.9063 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 4100/4130 train 1.8946 val 1.9064 bits/nt  497k tok/s
+C1e17_N10.6M_medium_s2 step 4129/4130 train 1.8907 val 1.9063 bits/nt  497k tok/s
+done C1e17_N10.6M_medium_s2: 1.9003 bits/nt

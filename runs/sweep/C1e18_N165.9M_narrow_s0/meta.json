@@ -1,0 +1,80 @@
+{
+  "run_id": "C1e18_N165.9M_narrow_s0",
+  "spec": {
+    "run_id": "C1e18_N165.9M_narrow_s0",
+    "budget_flops": 1e+18,
+    "size_index": 3,
+    "n_layer": 15,
+    "n_head": 15,
+    "n_embd": 960,
+    "n_non_embedding": 165917760,
+    "n_total": 165925440,
+    "block_size": 1024,
+    "tokens": 851502349,
+    "flops_per_token": 1174394880.0,
+    "tokens_per_param": 5.1320747640276725,
+    "frac_attention_flops": 0.15243663187632425,
+    "spread": "narrow",
+    "seed": 0
+  },
+  "model_config": {
+    "block_size": 1024,
+    "vocab_size": 8,
+    "n_layer": 15,
+    "n_head": 15,
+    "n_embd": 960,
+    "ffn_mult": 4,
+    "dropout": 0.0,
+    "bias": false,
+    "pos_emb": "rope",
+    "tie_embeddings": true
+  },
+  "param_report": {
+    "n_non_embedding": 165917760,
+    "n_embedding": 7680,
+    "n_total": 165925440,
+    "n_per_layer": 11061120,
+    "actual_total": 165925440,
+    "actual_non_embedding": 165917760
+  },
+  "optim": {
+    "lr": 0.0003804375,
+    "min_lr": 3.8043750000000007e-05,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "warmup_frac": 0.01,
+    "schedule": "cosine_to_token_budget"
+  },
+  "batching": {
+    "micro_batch": 16,
+    "grad_accum": 16,
+    "tokens_per_step": 262144,
+    "total_steps": 3248
+  },
+  "data": {
+    "train_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/narrow.bin",
+    "val_bin": "/home/asm242/palmer_scratch/gLM_scaling/data/corpora/val.bin",
+    "unique_tokens_U_D": 773677762,
+    "repetitions_R_D": 0.1005904406491136,
+    "epochs_equivalent": 1.1005904406491136
+  },
+  "truncated": false,
+  "max_steps": null,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "hardware": {
+    "node": "r109u24n01.mccleary.ycrc.yale.edu",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "slurm_job": "14544562_39",
+    "torch_cuda_build": "12.8",
+    "mfu_peak_flops": null,
+    "mfu_peak_source": "none",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "capability": "sm_86"
+  }
+}

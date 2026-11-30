@@ -1,0 +1,26 @@
+CONDA FILECOUNT WARNING: the file count in your home filesystem has reached 
+ a substantial fraction of the allowed limit ( 423k / 500k ).
+
+Please contact hpc@yale.edu for help transferring your conda folder(s):
+/home/asm242/.conda/envs -> please move and symlink to another filesystem
+/home/asm242/.conda/pkgs -> please move and symlink to another filesystem
+
+This will prevent conda pushing your home file count over the limit.
+
+[batch] lines:17
+[run] line=17 spread=broad size_index=14 lr=1.037319e-03
+C1e16_N3.1M_broad_s2 step 0/1206 train 2.8613 val 2.2157 bits/nt  12k tok/s
+C1e16_N3.1M_broad_s2 step 100/1206 train 1.9094 val 1.9140 bits/nt  1258k tok/s
+C1e16_N3.1M_broad_s2 step 200/1206 train 1.9103 val 1.9151 bits/nt  1241k tok/s
+C1e16_N3.1M_broad_s2 step 300/1206 train 1.9099 val 1.9120 bits/nt  1235k tok/s
+C1e16_N3.1M_broad_s2 step 400/1206 train 1.9083 val 1.9117 bits/nt  1232k tok/s
+C1e16_N3.1M_broad_s2 step 500/1206 train 1.9049 val 1.9104 bits/nt  1232k tok/s
+C1e16_N3.1M_broad_s2 step 600/1206 train 1.9055 val 1.9102 bits/nt  1232k tok/s
+C1e16_N3.1M_broad_s2 step 700/1206 train 1.9059 val 1.9098 bits/nt  1232k tok/s
+C1e16_N3.1M_broad_s2 step 800/1206 train 1.9049 val 1.9094 bits/nt  1232k tok/s
+C1e16_N3.1M_broad_s2 step 900/1206 train 1.9037 val 1.9092 bits/nt  1231k tok/s
+C1e16_N3.1M_broad_s2 step 1000/1206 train 1.9057 val 1.9089 bits/nt  1231k tok/s
+C1e16_N3.1M_broad_s2 step 1100/1206 train 1.9037 val 1.9087 bits/nt  1231k tok/s
+C1e16_N3.1M_broad_s2 step 1200/1206 train 1.9037 val 1.9085 bits/nt  1231k tok/s
+C1e16_N3.1M_broad_s2 step 1205/1206 train 1.9034 val 1.9085 bits/nt  1230k tok/s
+done C1e16_N3.1M_broad_s2: 1.9041 bits/nt

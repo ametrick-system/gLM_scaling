@@ -1,0 +1,26 @@
+
+CondaError: Run 'conda init' before 'conda deactivate'
+
+/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py:156: UserWarning: CUDA is not available or torch_xla is imported. Disabling autocast.
+  else torch.amp.autocast(device_type="cuda",
+Traceback (most recent call last):
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 303, in <module>
+    main()
+  File "/vast/palmer/scratch/gerstein/asm242/gLM_scaling/train.py", line 168, in main
+    model = GPT(cfg).to(a.device)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1384, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 965, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1370, in convert
+    return t.to(
+           ^^^^^
+  File "/home/asm242/.conda/envs/glm/lib/python3.12/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available
+FAILED line 38 (continuing batch)

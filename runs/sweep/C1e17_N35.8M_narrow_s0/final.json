@@ -1,0 +1,15 @@
+{
+  "truncated": false,
+  "run_id": "C1e17_N35.8M_narrow_s0",
+  "tokens_seen": 357564416,
+  "flops_spent": 9.992709136082534e+16,
+  "budget_flops": 1e+17,
+  "n_non_embedding": 35842752,
+  "spread": "narrow",
+  "seed": 0,
+  "unique_tokens_U_D": 773677762,
+  "repetitions_R_D": -0.5375008581415062,
+  "val_loss_nats": 1.3190064673423767,
+  "val_bits_per_nt": 1.9029240893353174,
+  "val_tokens_scored": 8192000
+}
